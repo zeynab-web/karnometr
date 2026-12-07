@@ -1,3 +1,4 @@
+console.log("karnometer js is alive!");
 const minuteslabel = document.getElementById("minutes");
 const secondslabel = document.getElementById("seconds");
 const millisecondslabel = document.getElementById("milliseconds");
