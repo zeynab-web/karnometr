@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>karnometr</title>
+   <script type="module" crossorigin src="./assets/index-jLMbFKCL.js"></script>
+   <link rel="stylesheet" crossorigin href="./assets/index-S53B2z4X.css">
+ </head>
+ <body class="bg-gray-600">
+  <div class="flex items-center justify-center min-h-screen w-full">
+   <div
+    class="shadow-lg shadow-gray-100 bg-gray-400 gap-4 rounded-3xl w-full aspect-square p-6 md:p-8 lg:p-10 max-w-xs"
+   >
+    <h1
+     class="text-4xl text-gray-100 shadow-2xs font-mono items-center flex justify-center gap-11"
+    >
+     کرنومتر
+    </h1>
+    <div class="border-b border-white pb-2"></div>
+    <div
+     class="items-center flex justify-center gap-5 md:7 lg:10 mt-5 md:mt-6 lg:mt-7"
+    >
+     <span id="minutes" class="text-3xl gap-4 text-white">00</span>
+     <span class="text-white">:</span>
+     <!--  -->
+     <span id="seconds" class="text-3xl text-white">000</span>
+     <span class="text-white">:</span>
+     <!--  -->
+     <span id="milliseconds" class="text-3xl text-white">000</span>
+    </div>
+    <!--  degheh -->
+    <div class="items-center flex justify-center gap-4 mt-5 md:mt-6 lg:mt-7">
+     <p class="text-zinc-50 font-mono">دقیقه:</p>
+     <p class="text-zinc-50 font-mono">ثانیه:</p>
+     <p class="text-zinc-50 font-mono whitespace-nowrap">میلی ثانیه</p>
+    </div>
+    <!-- buton#### -->
+
+    <div class="border-b border-white pb-2"></div>
+    <!--  -->
+    <div class="items-center justify-center flex gap-5 mt-5 md:gap-6 lg:gap-7">
+     <button
+      id="btnstart"
+      class="disabled:text-gray-800 disabled:hover:bg-green-300 disabled:cursor-not-allowed flex items-center active:bg-red-500 justify-center px-8 py-3 bg-blue- text-white rounded-xl transform transition-all p-4 duration-300 ease-in-out shadow-md hover:bg-blue-700 hover:scale-105 hover:shadow-lg active:scale-95"
+     >
+      شروع
+     </button>
+     <!--  -->
+     <button
+      id="btnpase"
+      class="flex items-center active:bg-red-500 justify-center px-8 py-3 bg-blue- text-white rounded-xl transform transition-all p-4 duration-300 ease-in-out shadow-md hover:bg-blue-700 hover:scale-105 hover:shadow-lg active:scale-95"
+     >
+      توقف
+     </button>
+     <!--  -->
+    </div>
+    <!--  مرحله دوم باتن -->
+    <div class="items-center justify-center flex gap-5 md:gap-6 lg:gap-7">
+     <button
+      id="btnfinish"
+      class="flex items-center active:bg-red-500 justify-center px-8 py-3 bg-blue- text-white rounded-xl transform transition-all p-4 duration-300 ease-in-out shadow-md hover:bg-blue-700 hover:scale-105 hover:shadow-lg active:scale-95"
+     >
+      پایان
+     </button>
+     <!--  -->
+     <button
+      id="btnreset"
+      class="flex items-center active:bg-red-500 justify-center px-8 py-3 bg-blue- text-white rounded-xl transform transition-all p-4 duration-300 ease-in-out shadow-md hover:bg-blue-700 hover:scale-105 hover:shadow-lg active:scale-95"
+     >
+      ریسیت
+     </button>
+    </div>
+    <!--  -->
+    <div class="border-b border-white pb-2"></div>
+    <div class="w-full max-w-xs mt-5">
+     <h3 class="text-white text-center mb-2 font-bold text-sm mt-5 opacity-70">
+      تاریخچه زمان
+     </h3>
+     <div
+      id="history "
+      class="w-full rounded-2xl max-h-40 bg-black/30 round-lg p-3 border border-white/10 scoroll-thin overflow-auto"
+     >
+      <ul id="record-list" class="space-y-2">
+       <!-- <li id=" record-empty" class="text-red-200 pl-0 font-mono">
+        هنوز زمانی ثبت نشده
+       </li> -->
+      </ul>
+     </div>
+    </div>
+   </div>
+   <!--  history log -->
+  </div>
+ </body>
+</html>
