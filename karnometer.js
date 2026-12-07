@@ -23,7 +23,6 @@ function startTimer() {
  startbutton.disabled = true;
  updatetimer();
  interval = setInterval(updatetimer, 10);
- startbutton.disabled = true;
 }
 // #####
 
